@@ -1,0 +1,40 @@
+name: Build release artifact
+on:
+  push:
+    tags: ['v[0-9]*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Verify version and tag
+        run: |
+          node -e 'const version = require("./package.json").version; const ref = process.env.GITHUB_REF; if (ref.startsWith("refs/tags/") && ref !== "refs/tags/v" + version) process.exit(1)'
+      - run: npm audit --omit=dev --audit-level=low
+      - run: npm audit --audit-level=low
+      - run: npm run check:generated
+      - run: npm test
+      - run: npm run package
+      - run: npm run test:vsix
+      - run: npm run release:metadata
+      - uses: actions/upload-artifact@v6
+        with:
+          name: devlite-release
+          path: |
+            artifacts/*.vsix
+            artifacts/*.sha256
+            artifacts/*.inventory.json
+            docs/release-notes-1.0.0.md
+          if-no-files-found: error

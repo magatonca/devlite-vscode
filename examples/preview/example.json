@@ -1,0 +1,8 @@
+{
+  "id": 1,
+  "title": "Orbit",
+  "enabled": true,
+  "description": null,
+  "tags": ["fixture", "preview"],
+  "metrics": { "points": 8, "ratio": 0.75 }
+}

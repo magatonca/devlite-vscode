@@ -1,0 +1,6 @@
+{
+  "folders": [
+    { "name": "Language samples", "path": "preview" },
+    { "name": "Framework and tooling samples", "path": "workspace" }
+  ]
+}

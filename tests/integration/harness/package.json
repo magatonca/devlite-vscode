@@ -1,0 +1,7 @@
+{
+  "name": "devlite-integration-driver",
+  "publisher": "devlite-local-test",
+  "version": "0.0.1",
+  "engines": { "vscode": "^1.90.0" },
+  "displayName": "DevLite Integration Driver"
+}

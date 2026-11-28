@@ -1,0 +1,6 @@
+node_modules/
+.npm-cache/
+out/
+artifacts/
+*.vsix
+__pycache__/

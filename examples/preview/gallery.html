@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ícones DevLite Studio</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script src="../../media/gallery-data.js" defer></script>
+  <script src="gallery.js" defer></script>
+</head>
+<body data-surface="dark">
+  <main>
+    <header>
+      <h1>Ícones DevLite Studio</h1>
+      <div class="controls">
+        <label>Pacote <select id="pack"></select></label>
+        <label>Fundo
+          <select id="surface">
+            <option value="dark">DevLite Dark</option>
+            <option value="light">DevLite Light</option>
+          </select>
+        </label>
+        <label>Tamanho
+          <select id="size">
+            <option value="16">16 px</option>
+            <option value="24">24 px</option>
+            <option value="32">32 px</option>
+          </select>
+        </label>
+        <label>Categoria <select id="category"></select></label>
+        <label>Pesquisar <input id="search" type="search" placeholder="Tecnologia, nome ou extensão"></label>
+      </div>
+    </header>
+    <p id="results" role="status"></p>
+    <ul id="icons" aria-label="Ícones encontrados"></ul>
+  </main>
+</body>
+</html>

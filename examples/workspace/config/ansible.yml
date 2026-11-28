@@ -1,0 +1,8 @@
+---
+- name: Preview fictional fixtures
+  hosts: localhost
+  gather_facts: false
+  tasks:
+    - name: Display fixture label
+      ansible.builtin.debug:
+        msg: Orbit

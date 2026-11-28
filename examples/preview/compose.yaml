@@ -1,0 +1,11 @@
+# Fictional service for syntax preview.
+x-preview: &preview
+  labels:
+    devlite.example.enabled: "true"
+
+services:
+  example:
+    <<: *preview
+    build:
+      context: .
+      dockerfile: Dockerfile

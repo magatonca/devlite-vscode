@@ -1,0 +1,93 @@
+{
+  "fonts": [
+    {
+      "id": "devlite",
+      "src": [
+        {
+          "path": "./devlite-product-icons.woff",
+          "format": "woff"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal"
+    }
+  ],
+  "iconDefinitions": {
+    "explorer-view-icon": {
+      "fontCharacter": "\\E000",
+      "fontId": "devlite"
+    },
+    "search-view-icon": {
+      "fontCharacter": "\\E001",
+      "fontId": "devlite"
+    },
+    "source-control-view-icon": {
+      "fontCharacter": "\\E002",
+      "fontId": "devlite"
+    },
+    "run-view-icon": {
+      "fontCharacter": "\\E003",
+      "fontId": "devlite"
+    },
+    "extensions-view-icon": {
+      "fontCharacter": "\\E004",
+      "fontId": "devlite"
+    },
+    "terminal-view-icon": {
+      "fontCharacter": "\\E005",
+      "fontId": "devlite"
+    },
+    "settings-gear": {
+      "fontCharacter": "\\E006",
+      "fontId": "devlite"
+    },
+    "account": {
+      "fontCharacter": "\\E007",
+      "fontId": "devlite"
+    },
+    "markers-view-icon": {
+      "fontCharacter": "\\E008",
+      "fontId": "devlite"
+    },
+    "output-view-icon": {
+      "fontCharacter": "\\E009",
+      "fontId": "devlite"
+    },
+    "test-view-icon": {
+      "fontCharacter": "\\E00A",
+      "fontId": "devlite"
+    },
+    "git-branch": {
+      "fontCharacter": "\\E00B",
+      "fontId": "devlite"
+    },
+    "bell": {
+      "fontCharacter": "\\E00C",
+      "fontId": "devlite"
+    },
+    "chevron-left": {
+      "fontCharacter": "\\E00D",
+      "fontId": "devlite"
+    },
+    "chevron-right": {
+      "fontCharacter": "\\E00E",
+      "fontId": "devlite"
+    },
+    "chevron-down": {
+      "fontCharacter": "\\E00F",
+      "fontId": "devlite"
+    },
+    "chevron-up": {
+      "fontCharacter": "\\E010",
+      "fontId": "devlite"
+    },
+    "new-file": {
+      "fontCharacter": "\\E011",
+      "fontId": "devlite"
+    },
+    "new-folder": {
+      "fontCharacter": "\\E012",
+      "fontId": "devlite"
+    }
+  }
+}

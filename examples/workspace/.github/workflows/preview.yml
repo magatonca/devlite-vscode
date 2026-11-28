@@ -1,0 +1,7 @@
+name: Demonstration fixture
+on: workflow_dispatch
+jobs:
+  fixture:
+    runs-on: ubuntu-latest
+    steps:
+      - run: printf '%s\n' Orbit

@@ -1,0 +1,143 @@
+{
+  "name": "devlite-studio-theme",
+  "displayName": "DevLite Studio Theme",
+  "description": "%extension.description%",
+  "version": "1.0.0",
+  "publisher": "magatonca",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/magatonca/devlite-vscode.git"
+  },
+  "engines": {
+    "vscode": "^1.90.0",
+    "node": "^22.0.0 || ^24.0.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "main": "./out/extension.js",
+  "l10n": "./l10n",
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "devliteStudio.openCustomization",
+        "title": "%command.openCustomization%",
+        "category": "DevLite Studio"
+      },
+      {
+        "command": "devliteStudio.openNativePickers",
+        "title": "%command.openNativePickers%",
+        "category": "DevLite Studio"
+      }
+    ],
+    "themes": [
+      {
+        "label": "DevLite Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/generated/devlite-dark-color-theme.json"
+      },
+      {
+        "label": "DevLite Light",
+        "uiTheme": "vs",
+        "path": "./themes/generated/devlite-light-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "devlite-colorful",
+        "label": "DevLite Colorful",
+        "path": "./icon-themes/devlite-colorful-icon-theme.json"
+      },
+      {
+        "id": "devlite-minimal",
+        "label": "DevLite Minimal",
+        "path": "./icon-themes/devlite-minimal-icon-theme.json"
+      },
+      {
+        "id": "devlite-neon",
+        "label": "DevLite Neon",
+        "path": "./icon-themes/devlite-neon-icon-theme.json"
+      },
+      {
+        "id": "devlite-mono",
+        "label": "DevLite Mono",
+        "path": "./icon-themes/devlite-mono-icon-theme.json"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "devliteStudio",
+          "title": "DevLite Studio",
+          "icon": "media/devlite.svg"
+        }
+      ]
+    },
+    "views": {
+      "devliteStudio": [
+        {
+          "id": "devliteStudio.customization",
+          "name": "DevLite Customization Studio",
+          "type": "webview"
+        }
+      ]
+    },
+    "productIconThemes": [
+      {
+        "id": "devlite-product-icons",
+        "label": "DevLite Product Icons",
+        "path": "./product-icons/devlite-product-icon-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p .",
+    "watch": "tsc -p . --watch",
+    "test": "npm run compile && node --test tests/extension.test.cjs tests/themes.test.mjs tests/icons.test.mjs tests/studio.test.cjs",
+    "vscode:prepublish": "npm run generate:themes && npm run generate:icons && npm run compile",
+    "package": "node -e \"require('node:fs').mkdirSync('artifacts', { recursive: true })\" && vsce package --no-dependencies --out artifacts/",
+    "generate:themes": "node scripts/generate-themes.mjs",
+    "test:vsix": "node --test tests/vsix.test.cjs",
+    "generate:icons": "node scripts/generate-icons.mjs",
+    "generate:product-icons": "python3 scripts/generate-product-icons.py",
+    "check:generated": "node scripts/generate-themes.mjs --check && node scripts/generate-icons.mjs --check",
+    "test:integration": "node scripts/run-vscode-tests.cjs",
+    "release:metadata": "node scripts/release-metadata.cjs"
+  },
+  "devDependencies": {
+    "@types/vscode": "1.90.0",
+    "@vscode/test-electron": "3.1.0",
+    "@vscode/vsce": "4.1.1",
+    "typescript": "5.9.3"
+  },
+  "icon": "assets/brand/icon.png",
+  "galleryBanner": {
+    "color": "#111827",
+    "theme": "dark"
+  },
+  "keywords": [
+    "devlite",
+    "dark theme",
+    "light theme",
+    "file icons",
+    "product icons",
+    "customization",
+    "accessibility"
+  ],
+  "bugs": {
+    "url": "https://github.com/magatonca/devlite-vscode/issues"
+  },
+  "homepage": "https://github.com/magatonca/devlite-vscode#readme",
+  "overrides": {
+    "@vscode/vsce": {
+      "minimatch": "11.0.1"
+    }
+  }
+}

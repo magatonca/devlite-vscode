@@ -1,0 +1,4 @@
+CREATE TABLE badges (
+    title TEXT NOT NULL,
+    count INTEGER NOT NULL DEFAULT 0
+);
