@@ -22,6 +22,18 @@ Compilação TypeScript, suítes automatizadas existentes, teste de conteúdo do
 
 [VSIX](../artifacts/devlite-studio-theme-1.0.0.vsix) · [SHA-256](../artifacts/devlite-studio-theme-1.0.0.vsix.sha256) · [Inventário](../artifacts/devlite-studio-theme-1.0.0.vsix.inventory.json) · [Notas da versão](../docs/release-notes-1.0.0.md)
 
-## GitHub
+## Publicação no GitHub
 
-`gh auth status --hostname github.com` informou que não há sessão autenticada. A API pública retornou HTTP 404 para `magatonca/devlite-vscode`. O resultado não distingue um repositório inexistente de um repositório privado ou inacessível. A cópia local está na branch `main`, sem commits nem remoto configurado. A publicação fica pendente da autenticação e da consulta com a conta autorizada. [Checklist](../docs/release-checklist.md)
+O CLI confirmou a conta `magatonca`. A consulta autenticada não encontrou o repositório, que foi criado como público. O código-fonte foi enviado à branch `main`, e a tag anotada `v1.0.0` aponta para `b29e81a5503e4ee3e53892bf7e903248650e6b14`. Os tópicos configurados são `devlite`, `icon-theme`, `vscode`, `vscode-extension` e `vscode-theme`. [Repositório público](https://github.com/magatonca/devlite-vscode) · [Release v1.0.0](https://github.com/magatonca/devlite-vscode/releases/tag/v1.0.0)
+
+A varredura de 1.235 arquivos elegíveis verificou nomes sensíveis e padrões de chaves privadas, tokens GitHub e npm, chaves AWS e credenciais em URLs, sem ocorrências. A release foi publicada como versão estável com notas, VSIX, SHA-256 e inventário. Baixei os três anexos sem autenticação, comparei seus bytes com os arquivos locais e conferi o SHA-256 do VSIX baixado. [Downloads da release](https://github.com/magatonca/devlite-vscode/releases/tag/v1.0.0)
+
+## GitHub Actions
+
+O empacotamento no ref `v1.0.0` passou. Disparei esse workflow manualmente porque o push atômico inicial não registrou a execução automática de empacotamento. [Build release artifact](https://github.com/magatonca/devlite-vscode/actions/runs/46141984294)
+
+A primeira validação passou em Linux e macOS com Node.js 22 e 24 e na auditoria e verificação da fonte. As duas variantes Windows falharam ao comparar os arquivos gerados. O commit `b8c6b42` padronizou finais de linha LF no checkout com `.gitattributes`. A tag, o código da extensão e os anexos permaneceram intactos. [Validação inicial](https://github.com/magatonca/devlite-vscode/actions/runs/46141939825)
+
+A validação após a correção passou em **9 de 9 jobs**. Linux, Windows e macOS passaram com Node.js 22 e 24. Também passaram a auditoria e a verificação da fonte WOFF, além da integração Electron no Linux com VS Code 1.90.0 e estável. O workflow disparado pelo push da correção também passou. [Validação completa](https://github.com/magatonca/devlite-vscode/actions/runs/46142060617) · [Validação do push](https://github.com/magatonca/devlite-vscode/actions/runs/46142060377)
+
+A matriz Windows e macOS confirma build, testes automatizados e empacotamento. A integração desktop nesses dois sistemas, a homologação completa em PT-BR e os testes com leitor de tela real continuam pendentes. A publicação no Marketplace e a integração com DevLite OS permanecem fora desta execução.

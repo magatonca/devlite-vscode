@@ -8,10 +8,11 @@
 - [x] Registrar a homologação visual parcial da RC.2 pelo responsável, incluindo os perfis em português.
 - [ ] Completar a validação funcional e textual em PT-BR no VS Code real.
 - [ ] Validar o fluxo completo com leitor de tela real.
-- [ ] Executar a matriz GitHub Actions depois da autorização do repositório e validar a instalação e a Webview em VS Code desktop no Windows e no macOS.
+- [x] Executar a matriz GitHub Actions de build, testes e empacotamento em Linux, Windows e macOS.
+- [ ] Validar a instalação e a Webview em VS Code desktop nativo no Windows e no macOS.
 - [ ] Confirmar publisher, links, canal privado de segurança e permissões de publicação.
 - [x] Registrar a aprovação do responsável para encerrar a homologação e gerar a versão definitiva 1.0.0.
-- [ ] Publicar no GitHub após autenticar o CLI e confirmar o repositório com a conta autorizada.
+- [x] Publicar no GitHub com a conta autorizada e verificar os três downloads públicos.
 - [ ] Obter autorização separada para publicação no Marketplace.
 - [ ] Validar a integração em VM e autorizar a inclusão no DevLite OS.
 
