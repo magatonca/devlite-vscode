@@ -1,18 +1,18 @@
-# Marketplace preparation
+# Visual Studio Marketplace
 
-| Field | Candidate |
+| Field | Published extension |
 | --- | --- |
-| Publisher requested | `magatonca` |
+| Publisher | DevLite (`magatonca`) |
 | Extension ID | `magatonca.devlite-studio-theme` |
 | Name | DevLite Studio Theme |
 | Slogan | Designed for Developers. Built for Productivity. |
 | Category | Themes |
-| Repository and support | `magatonca/devlite-vscode` and its future Issues page |
+| Repository and support | [GitHub](https://github.com/magatonca/devlite-vscode) and [Issues](https://github.com/magatonca/devlite-vscode/issues) |
 | License | MIT |
 | Icon | `assets/brand/icon.png`, 128 × 128 |
 | Banner and promotion | `assets/brand/banner.png` and `assets/brand/promo-light.png` |
 
-The local VSIX uses the definitive numeric version `1.0.0`. Marketplace publication requires separate authorization. The public publisher lookup did not establish that the ID is available or owned. Confirm it in the publisher management portal with an authorized account when publication is approved. The designated repository and support links also require activation and verification. [Marketplace publishing requirements](https://code.visualstudio.com/api/working-with-extensions/publishing-extension)
+The public Marketplace listing and installation by identifier were verified for version 1.0.0. [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=magatonca.devlite-studio-theme) · [Installation guide](installation.md)
 
 ## Manual release procedure after approval
 

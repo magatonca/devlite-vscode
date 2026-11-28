@@ -36,4 +36,14 @@ A primeira validação passou em Linux e macOS com Node.js 22 e 24 e na auditori
 
 A validação após a correção passou em **9 de 9 jobs**. Linux, Windows e macOS passaram com Node.js 22 e 24. Também passaram a auditoria e a verificação da fonte WOFF, além da integração Electron no Linux com VS Code 1.90.0 e estável. O workflow disparado pelo push da correção também passou. [Validação completa](https://github.com/magatonca/devlite-vscode/actions/runs/46142060617) · [Validação do push](https://github.com/magatonca/devlite-vscode/actions/runs/46142060377)
 
-A matriz Windows e macOS confirma build, testes automatizados e empacotamento. A integração desktop nesses dois sistemas, a homologação completa em PT-BR e os testes com leitor de tela real continuam pendentes. A publicação no Marketplace e a integração com DevLite OS permanecem fora desta execução.
+A matriz Windows e macOS confirma build, testes automatizados e empacotamento. A integração desktop nesses dois sistemas, a homologação completa em PT-BR e os testes com leitor de tela real continuam pendentes. A integração com DevLite OS segue planejada.
+
+## Encerramento no Visual Studio Marketplace
+
+A publicação aprovada pelo responsável foi confirmada na [listagem pública](https://marketplace.visualstudio.com/items?itemName=magatonca.devlite-studio-theme). O publisher exibido é **DevLite**, com ID `magatonca`. Em uma instância portátil isolada do VS Code 1.148.0 no Linux x86_64, executei `code --install-extension magatonca.devlite-studio-theme` e confirmei `magatonca.devlite-studio-theme@1.0.0` na lista de extensões instaladas.
+
+Por decisão do responsável, homologação com leitor de tela deixou de ser requisito de lançamento. A configuração do Orca em português permanece registrada e a homologação completa com leitor de tela continua sem confirmação. Os recursos de acessibilidade existentes foram preservados. As limitações de validação em Windows, macOS e PT-BR continuam documentadas.
+
+Os READMEs receberam badges de versão, instalações, avaliações, licença MIT e GitHub Actions. Os badges do Marketplace usam o VSMarketplaceBadges, com respostas SVG verificadas. O endereço oficial foi adicionado à descrição e ao campo de site do repositório.
+
+O desenvolvimento da versão 1.0.0 está encerrado. Esta atualização preserva o código da extensão, o VSIX e a tag `v1.0.0`. [Integração futura com DevLite OS e DevLite Update](../docs/devlite-integration.md)
